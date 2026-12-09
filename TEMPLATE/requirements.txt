@@ -1,0 +1,2 @@
+# Pin every library you import, e.g.
+# opencv-python==4.10.0.84
